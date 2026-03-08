@@ -21,10 +21,7 @@ export const COMPANY = {
     lat: 43.8562586,
     lng: 18.4130763,
   },
-  openingHours: [
-    "Mo-Fr 08:00-17:00",
-    "Sa 08:00-13:00",
-  ],
+  openingHours: ["Mo-Fr 08:00-17:00", "Sa 08:00-13:00"],
   priceRange: "$$",
   areaServed: ["Sarajevo", "Bosna i Hercegovina"],
   keywords: [
@@ -79,4 +76,4 @@ export const PRODUCTS = [
   },
 ] as const;
 
-export const SITE_URL = "https://portalkg.ba";
+export const SITE_URL = "https://portal-kg.vercel.app/";
