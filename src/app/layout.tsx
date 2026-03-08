@@ -49,7 +49,7 @@ export const metadata: Metadata = {
       "Više od 20 godina iskustva u izradi i ugradnji premium PVC i ALU stolarije u Sarajevu. REHAU profili, roletne, komarnici i ograde po mjeri.",
     images: [
       {
-        url: "/images/og-image.jpg",
+        url: "https://i.ibb.co/j9PtDShh/10642bb3-7f2b-484c-9977-a029e75a814d.png",
         width: 1200,
         height: 630,
         alt: "PORTAL-KG Sarajevo - Premium PVC i ALU Stolarija",
